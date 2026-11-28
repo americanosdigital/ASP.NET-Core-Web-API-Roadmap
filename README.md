@@ -26,8 +26,6 @@ Obrigado pelo seu apoio! ❤️
 
 # ASP.NET-Core-Web-API-Roadmap PTBR
 
-# ASP.NET Core Web API Roadmap
-
 ![.NET](https://img.shields.io/badge/.NET-10.0-purple)
 ![C#](https://img.shields.io/badge/C%23-14.0-blue)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-Web%20API-blueviolet)
