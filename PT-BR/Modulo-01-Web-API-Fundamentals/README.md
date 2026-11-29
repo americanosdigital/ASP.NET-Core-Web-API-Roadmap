@@ -26,13 +26,33 @@ Obrigado pelo seu apoio! ❤️
 
 # Módulo 01 — Fundamentos da Web API
 
-Este módulo apresenta os fundamentos do desenvolvimento
-de APIs utilizando C#, .NET e ASP.NET Core.
+## Objetivo
+Conhecer os fundamentos de HTTP, REST e ASP.NET Core e criar a estrutura inicial da nossa **Sales Management API**.
+
+## Pré-requisitos
+- Conhecimentos básicos de C# e orientação a objetos.
+- .NET SDK instalado.
+- Visual Studio 2022 atualizado e compatível com o SDK escolhido, ou Visual Studio Code.
+- Git e uma conta no GitHub.
 
 ## Aulas
+1. [Aula 01 — Introdução à ASP.NET Core Web API](Aula-01-Introducao-Web-API.md)
+2. [Aula 02 — Preparação do Ambiente .NET](Aula-02-Preparacao-Ambiente.md)
+3. [Aula 03 — Criando a Primeira Web API](Aula-03-Criando-Primeira-Web-API.md)
+4. [Aula 04 — Controllers e Endpoints](Aula-04-Controllers-e-Endpoints.md)
+5. [Aula 05 — Métodos HTTP e Operações CRUD](Aula-05-Metodos-HTTP-e-CRUD.md)
+6. [Aula 06 — HTTP Status Codes e Tratamento de Erros](Aula-06-Status-Codes-e-Tratamento-Erros.md)
+7. [Aula 07 — Swagger e OpenAPI](Aula-07-Swagger-e-OpenAPI.md)
+8. [Aula 08 — DTOs e Organização Inicial do Projeto](Aula-08-DTOs-e-Organizacao-Projeto.md)
 
-- [Aula 01 — Introdução à ASP.NET Core Web API](Aula-01-Introducao-Web-API.md)
+## Projeto prático
+Ao longo do roadmap, construiremos uma API de gerenciamento de vendas com clientes, produtos e pedidos. Neste módulo, o foco é compreender a estrutura HTTP e criar os primeiros endpoints. A integração com SQL Server será realizada no Módulo 02.
 
+## Convenções
+- Os exemplos deste módulo são introdutórios.
+- Quando houver dados em memória, eles serão temporários e desaparecerão ao reiniciar a aplicação.
+- Não armazene senhas, tokens ou connection strings com credenciais no repositório.
+- O projeto usará o framework e SDK .NET 10 se essa versão estiver instalada e compatível com sua IDE. Caso contrário, confirme a versão instalada antes de criar o projeto.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
 <div>
@@ -58,3 +78,4 @@ Obrigado pelo seu apoio! ❤️
 
 </div>
 --------------------------------------------------------------------------------------------------------------------------------------------------
+
