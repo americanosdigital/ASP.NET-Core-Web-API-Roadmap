@@ -24,52 +24,66 @@ Obrigado pelo seu apoio! ❤️
 </div>
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Module 02 — Entity Framework Core and SQL Server
+# Module-02-Entity-Framework-Core
+# Lesson 05 — DbContext and generated entities
 
 ## Goal
-Connect `SalesManagement.Api` to the existing `SQLRoadmapTrainingDB` database, learn Entity Framework Core, and implement data access using the **Database First** approach.
+Understand the generated context, its lifetime, and entity metadata without changing the database schema.
 
-> **Important:** this module reuses the database created in the SQL Developer Roadmap. Do not create another database, run migrations, or change existing tables during these lessons. Inspect the actual schema first.
+## 1. The role of DbContext
+`SalesDbContext` represents a unit of work with the database. It:
+- exposes entity sets through `DbSet`;
+- manages queries and changes;
+- tracks entity state;
+- coordinates `SaveChanges` and `SaveChangesAsync`.
 
-## Lessons
-1. [Database preparation and validation](Lesson-01-Database-Preparation-and-Validation.md)
-2. [Introduction to Entity Framework Core](Lesson-02-Introduction-to-Entity-Framework-Core.md)
-3. [SQL Server connection configuration](Lesson-03-SQL-Server-Connection.md)
-4. [Database First — scaffolding the existing database](Lesson-04-Database-First-Scaffolding.md)
-5. [DbContext and generated entities](Lesson-05-DbContext-and-Entities.md)
-6. [CRUD with Entity Framework Core](Lesson-06-CRUD-with-EF-Core.md)
-7. [Entity relationships](Lesson-07-Entity-Relationships.md)
-8. [Queries, filtering, and pagination](Lesson-08-Queries-Filtering-and-Pagination.md)
+## 2. Registering the context in Program.cs
+After scaffolding, confirm the namespace and context name match the generated files:
 
-## Prerequisites
-- SQL Server and SQL Server Management Studio (SSMS).
-- The ASP.NET Core Web API repository and `SalesManagement` solution.
-- .NET 10 SDK installed (verify with `dotnet --list-sdks`).
-- Access to `SQLRoadmapTrainingDB`.
-- Basic C#, LINQ, and HTTP knowledge.
-
-## Suggested structure
-```text
-aspnet-core-webapi-roadmap/
-├── PT-BR/Modulo-02-Entity-Framework-Core/
-├── EN/Module-02-Entity-Framework-Core/
-└── src/SalesManagement.Api/
-    ├── Data/
-    ├── Models/Database/
-    ├── Controllers/
-    ├── DTOs/
-    └── Program.cs
+```csharp
+builder.Services.AddDbContext<SalesDbContext>(options =>
+    options.UseSqlServer(
+        builder.Configuration.GetConnectionString("DefaultConnection")));
 ```
 
-## Module safety rules
-- Never commit passwords or secrets to GitHub.
-- Use User Secrets during local development.
-- Do not manually edit generated entity files without understanding the scaffolding process.
-- Do not run `database update`, `migrations add`, or schema-changing commands in this module.
-- Adjust the scaffold table list to the exact names found in SSMS.
+`AddDbContext` registers the context as Scoped by default, which fits the lifetime of an HTTP request.
+
+## 3. Entity vs. DTO
+- Entity: persisted model mapped to the database.
+- DTO: API input/output contract.
+- ViewModel: presentation model, when applicable.
+
+Do not return database entities directly from public endpoints. DTOs control exposed fields and help avoid navigation-property serialization cycles.
+
+## 4. Check connectivity
+After registering the context, a simple check can verify connectivity:
+
+```csharp
+var canConnect = await dbContext.Database.CanConnectAsync();
+```
+
+Use this in a protected diagnostic endpoint or a local test. Do not expose internal database details to API clients.
+
+## 5. Inspect model metadata
+You can inspect entity types mapped by the context:
+
+```csharp
+var entityTypes = dbContext.Model.GetEntityTypes();
+
+foreach (var entityType in entityTypes)
+{
+    Console.WriteLine(entityType.Name);
+}
+```
+
+## Exercise
+1. Locate `SalesDbContext`.
+2. Identify the generated `DbSet` properties.
+3. Review how keys and relationships are configured.
+4. Run a connectivity check locally.
 
 ## Completion criteria
-The API should connect to the existing database, run asynchronous queries, perform CRUD operations on verified tables, and support filtering/pagination. Only implement entities and relationships that actually exist in the database.
+You can locate the context, explain its role, and distinguish persisted entities from API DTOs.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
 <div>
@@ -95,5 +109,4 @@ Obrigado pelo seu apoio! ❤️
 
 </div>
 --------------------------------------------------------------------------------------------------------------------------------------------------
-
 
