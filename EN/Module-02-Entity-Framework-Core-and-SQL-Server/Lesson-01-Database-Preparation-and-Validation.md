@@ -24,6 +24,7 @@ Obrigado pelo seu apoio! ❤️
 </div>
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
+# Module-02-Entity-Framework-Core
 # Lesson 01 — Database preparation and validation
 
 ## Goal
