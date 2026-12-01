@@ -24,6 +24,7 @@ Obrigado pelo seu apoio! ❤️
 </div>
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
+# # Module-02-Entity-Framework-Core
 # Lesson 02 — Introduction to Entity Framework Core
 
 ## Goal
