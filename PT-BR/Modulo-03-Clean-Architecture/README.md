@@ -4,8 +4,8 @@
 ## ☕ Apoie o meu trabalho
 ## ☕ Support my work
 
-Se você acha este projeto útil e gostaria de apoiar o meu aprendizado contínuo e as minhas contribuições para projetos de código aberto (open source), considere me pagar um café!
-If you find this project useful and would like to support my ongoing learning and my contributions to open-source projects, please consider buying me a coffee!
+<p>Se você acha este projeto útil e gostaria de apoiar o meu aprendizado contínuo e as minhas contribuições para projetos de código aberto (open source), considere me pagar um café!</p>
+<p>If you find this project useful and would like to support my ongoing learning and my contributions to open-source projects, please consider buying me a coffee!</p>
 
 <p align="center">
 <a href="https://www.paypal.com/donate/?hosted_button_id=YUM9WDEBUMNXL">
@@ -26,7 +26,6 @@ Thank you for your support! ❤️
 
 </div>
 --------------------------------------------------------------------------------------------------------------------------------------------------
-
 
 # Módulo 03 — Clean Architecture
 
@@ -88,8 +87,8 @@ Siga as aulas na ordem. Faça commits pequenos, compile e execute os testes apó
 ## ☕ Apoie o meu trabalho
 ## ☕ Support my work
 
-Se você acha este projeto útil e gostaria de apoiar o meu aprendizado contínuo e as minhas contribuições para projetos de código aberto (open source), considere me pagar um café!
-If you find this project useful and would like to support my ongoing learning and my contributions to open-source projects, please consider buying me a coffee!
+<p>Se você acha este projeto útil e gostaria de apoiar o meu aprendizado contínuo e as minhas contribuições para projetos de código aberto (open source), considere me pagar um café!</p>
+<p>If you find this project useful and would like to support my ongoing learning and my contributions to open-source projects, please consider buying me a coffee!</p>
 
 <p align="center">
 <a href="https://www.paypal.com/donate/?hosted_button_id=YUM9WDEBUMNXL">
@@ -110,5 +109,3 @@ Thank you for your support! ❤️
 
 </div>
 --------------------------------------------------------------------------------------------------------------------------------------------------
-
-
